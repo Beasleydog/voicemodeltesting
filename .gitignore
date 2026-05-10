@@ -1,0 +1,39 @@
+# Nested repo / unrelated project
+TSS2026/
+
+# Local Python environments
+.venv/
+venv/
+env/
+
+# Python caches and test/tool caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Local config and secrets
+.env
+.env.*
+!.env.example
+
+# Editor and OS noise
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Generated model/training artifacts
+checkpoints/
+claws_intent_model/runs/
+claws_intent_model/model/
+
+# Logs and temporary files
+*.log
+*.tmp
+*.temp

@@ -1,0 +1,400 @@
+{"text": "report pressurized rover main battery as well as give me ev1 main battery please", "intents": ["get_primary_battery_level", "get_primary_battery_level_eva1"]}
+{"text": "check pr primary battery and report astronaut one primary battery", "intents": ["get_primary_battery_level", "get_primary_battery_level_eva1"]}
+{"text": "assistant status of pressurized rover primary battery level and show eva 1 primary battery please", "intents": ["get_primary_battery_level", "get_primary_battery_level_eva1"]}
+{"text": "fetch pressurized rover primary battery plus tell me suit one main battery", "intents": ["get_primary_battery_level", "get_primary_battery_level_eva1"]}
+{"text": "assistant show pressurized rover main battery, and show eva 1 primary battery level please", "intents": ["get_primary_battery_level", "get_primary_battery_level_eva1"]}
+{"text": "quick status report pressurized rover primary battery plus tell me astronaut one main battery please", "intents": ["get_primary_battery_level", "get_primary_battery_level_eva1"]}
+{"text": "tell me pressurized rover main battery, and status of astronaut one primary battery level", "intents": ["get_primary_battery_level", "get_primary_battery_level_eva1"]}
+{"text": "fetch pressurized rover primary battery level then status of crew member one primary battery level please", "intents": ["get_primary_battery_level", "get_primary_battery_level_eva1"]}
+{"text": "fetch rover main battery then show suit one primary battery", "intents": ["get_primary_battery_level", "get_primary_battery_level_eva1"]}
+{"text": "aia what's vehicle primary battery level then read suit one primary battery level please", "intents": ["get_primary_battery_level", "get_primary_battery_level_eva1"]}
+{"text": "quick status show rover primary battery level and fetch eva 1 primary battery level", "intents": ["get_primary_battery_level", "get_primary_battery_level_eva1"]}
+{"text": "assistant tell me pr main battery as well as fetch eva 1 main battery", "intents": ["get_primary_battery_level", "get_primary_battery_level_eva1"]}
+{"text": "quick status report rover primary battery plus fetch eva 1 primary battery please", "intents": ["get_primary_battery_level", "get_primary_battery_level_eva1"]}
+{"text": "what's rover primary battery level and fetch astronaut one main battery please", "intents": ["get_primary_battery_level", "get_primary_battery_level_eva1"]}
+{"text": "check vehicle main battery plus what is ev1 primary battery", "intents": ["get_primary_battery_level", "get_primary_battery_level_eva1"]}
+{"text": "give me pr main battery, and read eva 1 primary battery level please", "intents": ["get_primary_battery_level", "get_primary_battery_level_eva1"]}
+{"text": "show rover main battery, and what is astronaut one main battery please", "intents": ["get_primary_battery_level", "get_primary_battery_level_eva1"]}
+{"text": "quick status check pr primary battery then check eva 1 main battery", "intents": ["get_primary_battery_level", "get_primary_battery_level_eva1"]}
+{"text": "what is pressurized rover primary battery level plus fetch astronaut one main battery please", "intents": ["get_primary_battery_level", "get_primary_battery_level_eva1"]}
+{"text": "show vehicle primary battery, and what's ev1 main battery", "intents": ["get_primary_battery_level", "get_primary_battery_level_eva1"]}
+{"text": "read pr primary battery level as well as report eva 1 primary battery please", "intents": ["get_primary_battery_level", "get_primary_battery_level_eva1"]}
+{"text": "quick status give me vehicle main battery plus what's astronaut one primary battery level please", "intents": ["get_primary_battery_level", "get_primary_battery_level_eva1"]}
+{"text": "assistant check pr primary battery then status of ev1 primary battery level", "intents": ["get_primary_battery_level", "get_primary_battery_level_eva1"]}
+{"text": "assistant check pr main battery as well as read crew member one main battery please", "intents": ["get_primary_battery_level", "get_primary_battery_level_eva1"]}
+{"text": "what is rover primary battery plus what's ev1 main battery", "intents": ["get_primary_battery_level", "get_primary_battery_level_eva1"]}
+{"text": "assistant what's pr main battery then give me eva 1 main battery", "intents": ["get_primary_battery_level", "get_primary_battery_level_eva1"]}
+{"text": "read rover primary battery, and show crew member one primary battery", "intents": ["get_primary_battery_level", "get_primary_battery_level_eva1"]}
+{"text": "tell me pr main battery then show crew member one main battery please", "intents": ["get_primary_battery_level", "get_primary_battery_level_eva1"]}
+{"text": "fetch pr primary battery plus report eva 1 primary battery", "intents": ["get_primary_battery_level", "get_primary_battery_level_eva1"]}
+{"text": "quick status check vehicle primary battery level as well as show crew member one primary battery", "intents": ["get_primary_battery_level", "get_primary_battery_level_eva1"]}
+{"text": "fetch vehicle battery charge then status of astronaut two overall battery", "intents": ["get_battery_level", "get_battery_level_eva2"]}
+{"text": "quick status what's rover battery charge, and fetch astronaut two battery level", "intents": ["get_battery_level", "get_battery_level_eva2"]}
+{"text": "assistant what's rover overall battery as well as read eva 2 battery charge", "intents": ["get_battery_level", "get_battery_level_eva2"]}
+{"text": "fetch rover battery level and report ev2 battery level", "intents": ["get_battery_level", "get_battery_level_eva2"]}
+{"text": "aia what's pressurized rover overall battery and report suit two battery charge", "intents": ["get_battery_level", "get_battery_level_eva2"]}
+{"text": "tell me vehicle battery charge then give me suit two battery level", "intents": ["get_battery_level", "get_battery_level_eva2"]}
+{"text": "what's rover battery level then check astronaut two overall battery", "intents": ["get_battery_level", "get_battery_level_eva2"]}
+{"text": "give me pressurized rover overall battery and read eva 2 battery level please", "intents": ["get_battery_level", "get_battery_level_eva2"]}
+{"text": "what is rover battery level as well as status of ev2 battery level please", "intents": ["get_battery_level", "get_battery_level_eva2"]}
+{"text": "what's rover overall battery then check crew member two battery charge", "intents": ["get_battery_level", "get_battery_level_eva2"]}
+{"text": "fetch pr battery charge then what is ev2 battery charge please", "intents": ["get_battery_level", "get_battery_level_eva2"]}
+{"text": "what's pr battery charge as well as fetch astronaut two battery level", "intents": ["get_battery_level", "get_battery_level_eva2"]}
+{"text": "read pressurized rover overall battery plus give me suit two battery level", "intents": ["get_battery_level", "get_battery_level_eva2"]}
+{"text": "status of pr overall battery then report ev2 battery level please", "intents": ["get_battery_level", "get_battery_level_eva2"]}
+{"text": "what is vehicle battery level and check astronaut two battery level", "intents": ["get_battery_level", "get_battery_level_eva2"]}
+{"text": "aia status of pr battery level then what's ev2 battery level please", "intents": ["get_battery_level", "get_battery_level_eva2"]}
+{"text": "quick status fetch vehicle overall battery, and status of crew member two battery level", "intents": ["get_battery_level", "get_battery_level_eva2"]}
+{"text": "fetch pressurized rover overall battery plus what is suit two battery charge", "intents": ["get_battery_level", "get_battery_level_eva2"]}
+{"text": "aia status of pr battery charge plus check eva 2 battery level", "intents": ["get_battery_level", "get_battery_level_eva2"]}
+{"text": "check pr battery level as well as check suit two overall battery", "intents": ["get_battery_level", "get_battery_level_eva2"]}
+{"text": "quick status what's rover battery level and status of ev2 battery level", "intents": ["get_battery_level", "get_battery_level_eva2"]}
+{"text": "fetch pr battery charge then give me astronaut two battery level", "intents": ["get_battery_level", "get_battery_level_eva2"]}
+{"text": "aia show pressurized rover overall battery, and give me suit two battery charge please", "intents": ["get_battery_level", "get_battery_level_eva2"]}
+{"text": "report rover battery charge then tell me ev2 overall battery", "intents": ["get_battery_level", "get_battery_level_eva2"]}
+{"text": "fetch vehicle battery level, and fetch crew member two battery charge", "intents": ["get_battery_level", "get_battery_level_eva2"]}
+{"text": "show pressurized rover overall battery as well as tell me ev2 battery charge please", "intents": ["get_battery_level", "get_battery_level_eva2"]}
+{"text": "what is rover battery charge, and report eva 2 battery charge", "intents": ["get_battery_level", "get_battery_level_eva2"]}
+{"text": "aia tell me pressurized rover battery level and what is eva 2 overall battery", "intents": ["get_battery_level", "get_battery_level_eva2"]}
+{"text": "tell me pr battery charge and read eva 2 battery level", "intents": ["get_battery_level", "get_battery_level_eva2"]}
+{"text": "give me rover battery level and status of crew member two battery charge", "intents": ["get_battery_level", "get_battery_level_eva2"]}
+{"text": "give me rover primary fan speed as well as show astronaut one primary fan rpm", "intents": ["get_fan_pri_rpm", "get_fan_pri_rpm_eva1"]}
+{"text": "report pr fan a rpm then what's crew member one primary fan speed", "intents": ["get_fan_pri_rpm", "get_fan_pri_rpm_eva1"]}
+{"text": "aia check pressurized rover primary fan speed, and fetch suit one primary fan speed", "intents": ["get_fan_pri_rpm", "get_fan_pri_rpm_eva1"]}
+{"text": "check vehicle primary fan rpm as well as status of ev1 fan a rpm", "intents": ["get_fan_pri_rpm", "get_fan_pri_rpm_eva1"]}
+{"text": "show vehicle fan a rpm plus tell me astronaut one fan a rpm", "intents": ["get_fan_pri_rpm", "get_fan_pri_rpm_eva1"]}
+{"text": "what's vehicle primary fan speed then fetch suit one fan a rpm", "intents": ["get_fan_pri_rpm", "get_fan_pri_rpm_eva1"]}
+{"text": "assistant read rover primary fan speed plus show eva 1 primary fan speed", "intents": ["get_fan_pri_rpm", "get_fan_pri_rpm_eva1"]}
+{"text": "give me vehicle primary fan rpm plus status of eva 1 primary fan speed please", "intents": ["get_fan_pri_rpm", "get_fan_pri_rpm_eva1"]}
+{"text": "read vehicle primary fan rpm then what's suit one primary fan speed", "intents": ["get_fan_pri_rpm", "get_fan_pri_rpm_eva1"]}
+{"text": "quick status fetch vehicle fan a rpm and give me astronaut one primary fan speed please", "intents": ["get_fan_pri_rpm", "get_fan_pri_rpm_eva1"]}
+{"text": "assistant status of pressurized rover primary fan speed and read eva 1 fan a rpm please", "intents": ["get_fan_pri_rpm", "get_fan_pri_rpm_eva1"]}
+{"text": "tell me pressurized rover fan a rpm then report astronaut one fan a rpm", "intents": ["get_fan_pri_rpm", "get_fan_pri_rpm_eva1"]}
+{"text": "what is rover fan a rpm plus show suit one fan a rpm", "intents": ["get_fan_pri_rpm", "get_fan_pri_rpm_eva1"]}
+{"text": "status of pressurized rover fan a rpm, and check ev1 primary fan rpm please", "intents": ["get_fan_pri_rpm", "get_fan_pri_rpm_eva1"]}
+{"text": "tell me rover primary fan speed plus read eva 1 primary fan rpm", "intents": ["get_fan_pri_rpm", "get_fan_pri_rpm_eva1"]}
+{"text": "quick status show pr primary fan rpm then what is eva 1 primary fan speed", "intents": ["get_fan_pri_rpm", "get_fan_pri_rpm_eva1"]}
+{"text": "status of vehicle primary fan rpm and report crew member one primary fan speed", "intents": ["get_fan_pri_rpm", "get_fan_pri_rpm_eva1"]}
+{"text": "tell me rover primary fan speed then tell me eva 1 primary fan speed", "intents": ["get_fan_pri_rpm", "get_fan_pri_rpm_eva1"]}
+{"text": "status of pr fan a rpm and status of crew member one primary fan rpm", "intents": ["get_fan_pri_rpm", "get_fan_pri_rpm_eva1"]}
+{"text": "report rover primary fan rpm plus show suit one fan a rpm", "intents": ["get_fan_pri_rpm", "get_fan_pri_rpm_eva1"]}
+{"text": "quick status tell me rover primary fan rpm and fetch eva 1 primary fan rpm", "intents": ["get_fan_pri_rpm", "get_fan_pri_rpm_eva1"]}
+{"text": "aia what is pr fan a rpm plus read eva 1 primary fan rpm", "intents": ["get_fan_pri_rpm", "get_fan_pri_rpm_eva1"]}
+{"text": "report vehicle primary fan speed, and status of eva 1 fan a rpm", "intents": ["get_fan_pri_rpm", "get_fan_pri_rpm_eva1"]}
+{"text": "show pressurized rover primary fan rpm then give me eva 1 fan a rpm", "intents": ["get_fan_pri_rpm", "get_fan_pri_rpm_eva1"]}
+{"text": "assistant what is pressurized rover primary fan speed and status of suit one primary fan rpm", "intents": ["get_fan_pri_rpm", "get_fan_pri_rpm_eva1"]}
+{"text": "quick status what is vehicle primary fan speed, and what is crew member one primary fan rpm please", "intents": ["get_fan_pri_rpm", "get_fan_pri_rpm_eva1"]}
+{"text": "report pressurized rover primary fan rpm as well as give me crew member one fan a rpm", "intents": ["get_fan_pri_rpm", "get_fan_pri_rpm_eva1"]}
+{"text": "aia check pr fan a rpm, and report astronaut one fan a rpm", "intents": ["get_fan_pri_rpm", "get_fan_pri_rpm_eva1"]}
+{"text": "fetch pressurized rover fan a rpm and fetch astronaut one primary fan speed", "intents": ["get_fan_pri_rpm", "get_fan_pri_rpm_eva1"]}
+{"text": "read vehicle primary fan speed plus fetch crew member one fan a rpm", "intents": ["get_fan_pri_rpm", "get_fan_pri_rpm_eva1"]}
+{"text": "aia read pr co2 scrubber a, and tell me suit two scrubber a co2", "intents": ["get_scrubber_a_co2_storage", "get_scrubber_a_co2_storage_eva2"]}
+{"text": "fetch pr co2 scrubber a then tell me ev2 scrubber a storage please", "intents": ["get_scrubber_a_co2_storage", "get_scrubber_a_co2_storage_eva2"]}
+{"text": "quick status show pr scrubber a co2 plus report astronaut two co2 scrubber a", "intents": ["get_scrubber_a_co2_storage", "get_scrubber_a_co2_storage_eva2"]}
+{"text": "read vehicle scrubber a co2 then read eva 2 co2 scrubber a", "intents": ["get_scrubber_a_co2_storage", "get_scrubber_a_co2_storage_eva2"]}
+{"text": "status of vehicle co2 scrubber a as well as tell me crew member two scrubber a co2 please", "intents": ["get_scrubber_a_co2_storage", "get_scrubber_a_co2_storage_eva2"]}
+{"text": "what's rover scrubber a co2, and status of astronaut two scrubber a storage", "intents": ["get_scrubber_a_co2_storage", "get_scrubber_a_co2_storage_eva2"]}
+{"text": "check vehicle scrubber a co2 as well as fetch astronaut two scrubber a storage", "intents": ["get_scrubber_a_co2_storage", "get_scrubber_a_co2_storage_eva2"]}
+{"text": "show pr scrubber a storage plus what is eva 2 co2 scrubber a", "intents": ["get_scrubber_a_co2_storage", "get_scrubber_a_co2_storage_eva2"]}
+{"text": "show vehicle scrubber a co2 plus report eva 2 co2 scrubber a", "intents": ["get_scrubber_a_co2_storage", "get_scrubber_a_co2_storage_eva2"]}
+{"text": "assistant what's vehicle co2 scrubber a, and what's suit two scrubber a co2", "intents": ["get_scrubber_a_co2_storage", "get_scrubber_a_co2_storage_eva2"]}
+{"text": "fetch pressurized rover scrubber a storage then tell me ev2 scrubber a storage", "intents": ["get_scrubber_a_co2_storage", "get_scrubber_a_co2_storage_eva2"]}
+{"text": "check rover scrubber a storage and give me astronaut two co2 scrubber a please", "intents": ["get_scrubber_a_co2_storage", "get_scrubber_a_co2_storage_eva2"]}
+{"text": "aia what's vehicle scrubber a co2 then give me crew member two scrubber a co2", "intents": ["get_scrubber_a_co2_storage", "get_scrubber_a_co2_storage_eva2"]}
+{"text": "assistant give me rover scrubber a storage, and show suit two scrubber a storage", "intents": ["get_scrubber_a_co2_storage", "get_scrubber_a_co2_storage_eva2"]}
+{"text": "give me pr co2 scrubber a plus tell me suit two scrubber a co2", "intents": ["get_scrubber_a_co2_storage", "get_scrubber_a_co2_storage_eva2"]}
+{"text": "assistant what's pressurized rover co2 scrubber a, and report crew member two scrubber a storage please", "intents": ["get_scrubber_a_co2_storage", "get_scrubber_a_co2_storage_eva2"]}
+{"text": "assistant what's vehicle scrubber a storage then what's eva 2 scrubber a co2 please", "intents": ["get_scrubber_a_co2_storage", "get_scrubber_a_co2_storage_eva2"]}
+{"text": "fetch pr scrubber a storage plus fetch eva 2 scrubber a co2", "intents": ["get_scrubber_a_co2_storage", "get_scrubber_a_co2_storage_eva2"]}
+{"text": "assistant status of pr co2 scrubber a, and read crew member two scrubber a co2 please", "intents": ["get_scrubber_a_co2_storage", "get_scrubber_a_co2_storage_eva2"]}
+{"text": "quick status show rover scrubber a co2 as well as report eva 2 scrubber a storage", "intents": ["get_scrubber_a_co2_storage", "get_scrubber_a_co2_storage_eva2"]}
+{"text": "quick status tell me pressurized rover co2 scrubber a then what is astronaut two scrubber a storage", "intents": ["get_scrubber_a_co2_storage", "get_scrubber_a_co2_storage_eva2"]}
+{"text": "aia show vehicle scrubber a co2 then give me astronaut two co2 scrubber a", "intents": ["get_scrubber_a_co2_storage", "get_scrubber_a_co2_storage_eva2"]}
+{"text": "report vehicle scrubber a co2 plus show crew member two scrubber a co2", "intents": ["get_scrubber_a_co2_storage", "get_scrubber_a_co2_storage_eva2"]}
+{"text": "aia tell me pr co2 scrubber a then what is astronaut two scrubber a storage", "intents": ["get_scrubber_a_co2_storage", "get_scrubber_a_co2_storage_eva2"]}
+{"text": "read rover scrubber a storage and report crew member two scrubber a storage please", "intents": ["get_scrubber_a_co2_storage", "get_scrubber_a_co2_storage_eva2"]}
+{"text": "check vehicle co2 scrubber a then fetch suit two scrubber a storage", "intents": ["get_scrubber_a_co2_storage", "get_scrubber_a_co2_storage_eva2"]}
+{"text": "read pr co2 scrubber a, and what's crew member two scrubber a co2", "intents": ["get_scrubber_a_co2_storage", "get_scrubber_a_co2_storage_eva2"]}
+{"text": "what is pressurized rover scrubber a storage plus status of astronaut two scrubber a co2", "intents": ["get_scrubber_a_co2_storage", "get_scrubber_a_co2_storage_eva2"]}
+{"text": "assistant fetch rover scrubber a storage, and what's eva 2 scrubber a storage", "intents": ["get_scrubber_a_co2_storage", "get_scrubber_a_co2_storage_eva2"]}
+{"text": "aia what's rover co2 scrubber a plus fetch ev2 scrubber a storage", "intents": ["get_scrubber_a_co2_storage", "get_scrubber_a_co2_storage_eva2"]}
+{"text": "read eva 1 temperature, and give me rover inside temperature", "intents": ["get_cabin_temperature", "get_temperature_eva1"]}
+{"text": "status of eva 1 thermal reading and give me vehicle inside temperature", "intents": ["get_cabin_temperature", "get_temperature_eva1"]}
+{"text": "aia show ev1 suit temperature, and status of vehicle cabin temperature", "intents": ["get_cabin_temperature", "get_temperature_eva1"]}
+{"text": "aia show suit one suit temperature then read vehicle inside temperature", "intents": ["get_cabin_temperature", "get_temperature_eva1"]}
+{"text": "what is ev1 suit temperature, and report pressurized rover cabin temperature", "intents": ["get_cabin_temperature", "get_temperature_eva1"]}
+{"text": "aia report suit one temperature, and status of vehicle inside temperature", "intents": ["get_cabin_temperature", "get_temperature_eva1"]}
+{"text": "what's astronaut one suit temperature then give me vehicle inside temperature", "intents": ["get_cabin_temperature", "get_temperature_eva1"]}
+{"text": "aia read ev1 suit temperature and show pressurized rover cabin temperature", "intents": ["get_cabin_temperature", "get_temperature_eva1"]}
+{"text": "fetch astronaut one thermal reading and report pressurized rover cabin temperature please", "intents": ["get_cabin_temperature", "get_temperature_eva1"]}
+{"text": "give me eva 1 suit temperature as well as check vehicle cabin temperature", "intents": ["get_cabin_temperature", "get_temperature_eva1"]}
+{"text": "show astronaut one thermal reading plus give me pr inside temperature", "intents": ["get_cabin_temperature", "get_temperature_eva1"]}
+{"text": "tell me suit one thermal reading, and what's vehicle cabin temperature", "intents": ["get_cabin_temperature", "get_temperature_eva1"]}
+{"text": "aia status of crew member one thermal reading, and what is pressurized rover cabin temperature", "intents": ["get_cabin_temperature", "get_temperature_eva1"]}
+{"text": "quick status check suit one thermal reading then check pressurized rover inside temperature please", "intents": ["get_cabin_temperature", "get_temperature_eva1"]}
+{"text": "tell me eva 1 suit temperature then give me rover cabin temperature", "intents": ["get_cabin_temperature", "get_temperature_eva1"]}
+{"text": "assistant check crew member one suit temperature plus status of pressurized rover cabin temperature", "intents": ["get_cabin_temperature", "get_temperature_eva1"]}
+{"text": "show eva 1 thermal reading and show vehicle inside temperature please", "intents": ["get_cabin_temperature", "get_temperature_eva1"]}
+{"text": "show astronaut one temperature as well as report rover inside temperature", "intents": ["get_cabin_temperature", "get_temperature_eva1"]}
+{"text": "status of suit one thermal reading plus tell me rover inside temperature", "intents": ["get_cabin_temperature", "get_temperature_eva1"]}
+{"text": "check eva 1 thermal reading plus report pr cabin temperature please", "intents": ["get_cabin_temperature", "get_temperature_eva1"]}
+{"text": "show suit one suit temperature then what's rover cabin temperature", "intents": ["get_cabin_temperature", "get_temperature_eva1"]}
+{"text": "assistant fetch eva 1 suit temperature and show pressurized rover cabin temperature", "intents": ["get_cabin_temperature", "get_temperature_eva1"]}
+{"text": "tell me eva 1 thermal reading and check pressurized rover inside temperature", "intents": ["get_cabin_temperature", "get_temperature_eva1"]}
+{"text": "check suit one temperature and what's rover inside temperature please", "intents": ["get_cabin_temperature", "get_temperature_eva1"]}
+{"text": "read astronaut one suit temperature then tell me vehicle inside temperature", "intents": ["get_cabin_temperature", "get_temperature_eva1"]}
+{"text": "aia tell me crew member one suit temperature plus check rover inside temperature", "intents": ["get_cabin_temperature", "get_temperature_eva1"]}
+{"text": "status of astronaut one temperature as well as show vehicle cabin temperature please", "intents": ["get_cabin_temperature", "get_temperature_eva1"]}
+{"text": "report crew member one suit temperature plus show pr cabin temperature", "intents": ["get_cabin_temperature", "get_temperature_eva1"]}
+{"text": "show crew member one suit temperature, and give me vehicle cabin temperature please", "intents": ["get_cabin_temperature", "get_temperature_eva1"]}
+{"text": "aia check eva 1 thermal reading plus check pr inside temperature", "intents": ["get_cabin_temperature", "get_temperature_eva1"]}
+{"text": "assistant read crew member two coolant gas pressure, fetch ev2 o2 usage, and whats pr rover elapsed time", "intents": ["get_coolant_gas_pressure_eva2", "get_oxy_consumption_eva2", "get_rover_elapsed_time"]}
+{"text": "fetch ev1 temperature and what's pr sim running flag please", "intents": ["get_sim_running", "get_temperature_eva1"]}
+{"text": "assistant status of pressurized rover oxygen storage, show vehicle distance traveled, and report pressurized rover scrubber b storage plz", "intents": ["get_distance_traveled", "get_oxygen_storage", "get_scrubber_b_co2_storage"]}
+{"text": "check astronaut one co2 pressure in helmet, whats eva 1 suit oxygen pressure, and give me eva 1 coolant liquid pressure", "intents": ["get_coolant_liquid_pressure_eva1", "get_helmet_pressure_co2_eva1", "get_suit_pressure_oxy_eva1"]}
+{"text": "tell me pr illumination plus report ev2 coolant liquid pressure", "intents": ["get_coolant_liquid_pressure_eva2", "get_sunlight"]}
+{"text": "what's crew member two primary fan rpm, give me suit two liquid side coolant pressure, and what is astronaut two eva elapsed time", "intents": ["get_coolant_liquid_pressure_eva2", "get_eva_elapsed_time_eva2", "get_fan_pri_rpm_eva2"]}
+{"text": "aia fetch pressurized rover east west coordinate, status of pressurized rover external temperature, and fetch rover elevation", "intents": ["get_external_temp", "get_rover_pos_x", "get_rover_pos_z"]}
+{"text": "aia fetch rover y position, what's suit two co2 generation rate, and tell me pr cabin pressure", "intents": ["get_cabin_pressure", "get_co2_production_eva2", "get_rover_pos_y"]}
+{"text": "put pressurized rover lights off, what is eva 1 heart rate, and report crew member one coolant level", "intents": ["get_coolant_storage_eva1", "get_heart_rate_eva1", "set_lights_off"]}
+{"text": "aia tell me ev1 co2 generation rate then what is pressurized rover throttle please", "intents": ["get_co2_production_eva1", "get_throttle"]}
+{"text": "whats astronaut one backup fan speed, whats crew member two backup fan speed, and fetch suit two scrubber a co2", "intents": ["get_fan_sec_rpm_eva1", "get_fan_sec_rpm_eva2", "get_scrubber_a_co2_storage_eva2"]}
+{"text": "fetch eva 1 other gas pressure and what's ev1 helmet co2 pressure", "intents": ["get_helmet_pressure_co2_eva1", "get_suit_pressure_other_eva1"]}
+{"text": "give me astronaut two co2 pressure in suit, check pressurized rover primary battery, and switch pressurized rover cabin cooling off", "intents": ["get_primary_battery_level", "get_suit_pressure_co2_eva2", "set_cabin_cooling_off"]}
+{"text": "check eva 1 primary fan speed as well as give me eva 2 co2 pressure in helmet please", "intents": ["get_fan_pri_rpm_eva1", "get_helmet_pressure_co2_eva2"]}
+{"text": "show suit two primary fan speed then check ev1 suit co2 pressure", "intents": ["get_fan_pri_rpm_eva2", "get_suit_pressure_co2_eva1"]}
+{"text": "report eva 2 secondary oxygen storage then what is pr main battery", "intents": ["get_oxy_sec_storage_eva2", "get_primary_battery_level"]}
+{"text": "whats rover met then read pr battery level plz", "intents": ["get_battery_level", "get_rover_elapsed_time"]}
+{"text": "status of pressurized rover o2 storage and read astronaut one suit temperature", "intents": ["get_oxygen_storage", "get_temperature_eva1"]}
+{"text": "assistant status of eva 1 primary battery level, status of rover throttle percent, and what is eva 2 suit co2 pressure please", "intents": ["get_primary_battery_level_eva1", "get_suit_pressure_co2_eva2", "get_throttle"]}
+{"text": "quick status give me vehicle cooling pressure, what's crew member one co2 scrubber b, and toggle vehicle lights off please", "intents": ["get_coolant_pressure", "get_scrubber_b_co2_storage_eva1", "set_lights_off"]}
+{"text": "change pressurized rover cabin cooling on, what's pressurized rover steering input, and read pr coolant storage please", "intents": ["get_coolant_storage", "get_steering", "set_cabin_cooling_on"]}
+{"text": "give me ev2 coolant liquid pressure, and tell me astronaut two total suit pressure", "intents": ["get_coolant_liquid_pressure_eva2", "get_suit_pressure_total_eva2"]}
+{"text": "quick status check suit two liquid side coolant pressure, check eva 1 coolant level, and what's astronaut one backup fan speed", "intents": ["get_coolant_liquid_pressure_eva2", "get_coolant_storage_eva1", "get_fan_sec_rpm_eva1"]}
+{"text": "status of crew member one overall suit pressure, tell me rover cabin setpoint, and fetch eva 2 temperature", "intents": ["get_cabin_temperature_target", "get_suit_pressure_total_eva1", "get_temperature_eva2"]}
+{"text": "report astronaut two eva elapsed time, check astronaut two scrubber a co2, and set pr ac on", "intents": ["get_eva_elapsed_time_eva2", "get_scrubber_a_co2_storage_eva2", "set_cabin_cooling_on"]}
+{"text": "check crew member two secondary o2 pressure, tell me rover brake state, and status of pressurized rover bank angle", "intents": ["get_brakes", "get_oxy_sec_pressure_eva2", "get_roll"]}
+{"text": "fetch crew member one co2 pressure in suit as well as tell me crew member one primary o2 pressure", "intents": ["get_oxy_pri_pressure_eva1", "get_suit_pressure_co2_eva1"]}
+{"text": "aia fetch crew member one co2 production plus status of eva 1 scrubber b co2", "intents": ["get_co2_production_eva1", "get_scrubber_b_co2_storage_eva1"]}
+{"text": "report ev1 bpm and read pr primary battery level", "intents": ["get_heart_rate_eva1", "get_primary_battery_level"]}
+{"text": "aia report eva 1 co2 pressure in helmet, read astronaut one primary o2 storage, and give me crew member one coolant storage", "intents": ["get_coolant_storage_eva1", "get_helmet_pressure_co2_eva1", "get_oxy_pri_storage_eva1"]}
+{"text": "status of pr secondary battery level, fetch pressurized rover ambient temperature, and show rover cooling", "intents": ["get_cabin_cooling", "get_external_temp", "get_secondary_battery_level"]}
+{"text": "what is astronaut one eva elapsed time and status of astronaut one total suit pressure", "intents": ["get_eva_elapsed_time_eva1", "get_suit_pressure_total_eva1"]}
+{"text": "show eva 2 suit elapsed time plus what's ev2 backup fan speed plz", "intents": ["get_eva_elapsed_time_eva2", "get_fan_sec_rpm_eva2"]}
+{"text": "what is suit two non o2 co2 pressure as well as fetch astronaut one co2 generation rate please", "intents": ["get_co2_production_eva1", "get_suit_pressure_other_eva2"]}
+{"text": "quick status check pr battery charge as well as report ev2 co2 scrubber b", "intents": ["get_battery_level", "get_scrubber_b_co2_storage_eva2"]}
+{"text": "show crew member one fan b rpm, fetch pr distance traveled, and show astronaut two coolant level", "intents": ["get_coolant_storage_eva2", "get_distance_traveled", "get_fan_sec_rpm_eva1"]}
+{"text": "aia check pr total distance then what's vehicle x position plz", "intents": ["get_distance_traveled", "get_rover_pos_x"]}
+{"text": "assistant what is pressurized rover cabin setpoint, fetch crew member two scrubber b co2, and show astronaut two total suit pressure please", "intents": ["get_cabin_temperature_target", "get_scrubber_b_co2_storage_eva2", "get_suit_pressure_total_eva2"]}
+{"text": "assistant switch rover cabin heating on as well as what's vehicle scrubber a co2", "intents": ["get_scrubber_a_co2_storage", "set_cabin_heating_on"]}
+{"text": "give me vehicle wheel angle, and what's pr range to base", "intents": ["get_distance_from_base", "get_steering"]}
+{"text": "tell me suit two primary fan speed, check rover brake state, and whats crew member one secondary fan rpm", "intents": ["get_brakes", "get_fan_pri_rpm_eva2", "get_fan_sec_rpm_eva1"]}
+{"text": "what is pr secondary fan rpm, read crew member one backup battery, and show ev1 co2 pressure in helmet", "intents": ["get_fan_sec_rpm", "get_helmet_pressure_co2_eva1", "get_secondary_battery_level_eva1"]}
+{"text": "check suit two other gas pressure, what is pr wheel angle, and check crew member one primary fan speed", "intents": ["get_fan_pri_rpm_eva1", "get_steering", "get_suit_pressure_other_eva2"]}
+{"text": "aia read eva 1 co2 production, and give me eva 1 primary battery level", "intents": ["get_co2_production_eva1", "get_primary_battery_level_eva1"]}
+{"text": "aia switch pr lights off plus whats eva 2 battery charge", "intents": ["get_battery_level_eva2", "set_lights_off"]}
+{"text": "change pressurized rover heating off, give me suit one co2 pressure in suit, and show rover cabin temperature plz", "intents": ["get_cabin_temperature", "get_suit_pressure_co2_eva1", "set_cabin_heating_off"]}
+{"text": "read ev2 co2 pressure in helmet as well as read pressurized rover north south coordinate", "intents": ["get_helmet_pressure_co2_eva2", "get_rover_pos_y"]}
+{"text": "aia tell me pr sunlight, report eva 2 liquid side coolant pressure, and change pressurized rover cooling off please", "intents": ["get_coolant_liquid_pressure_eva2", "get_sunlight", "set_cabin_cooling_off"]}
+{"text": "what's crew member two suit oxygen pressure, read astronaut one scrubber a co2, and show astronaut one secondary oxygen pressure", "intents": ["get_oxy_sec_pressure_eva1", "get_scrubber_a_co2_storage_eva1", "get_suit_pressure_oxy_eva2"]}
+{"text": "aia what's pressurized rover heating, tell me astronaut one scrubber a co2, and give me pressurized rover lidar scan", "intents": ["get_cabin_heating", "get_lidar", "get_scrubber_a_co2_storage_eva1"]}
+{"text": "quick status tell me eva 2 overall battery, status of eva 2 total suit pressure, and show ev1 scrubber b storage", "intents": ["get_battery_level_eva2", "get_scrubber_b_co2_storage_eva1", "get_suit_pressure_total_eva2"]}
+{"text": "report eva 1 secondary o2 pressure then show pr inside temperature", "intents": ["get_cabin_temperature", "get_oxy_sec_pressure_eva1"]}
+{"text": "tell me suit two coolant gas pressure as well as switch pr cabin cooling off please", "intents": ["get_coolant_gas_pressure_eva2", "set_cabin_cooling_off"]}
+{"text": "assistant what's astronaut two primary oxygen pressure, read astronaut two co2 production, and fetch suit two co2 scrubber b", "intents": ["get_co2_production_eva2", "get_oxy_pri_pressure_eva2", "get_scrubber_b_co2_storage_eva2"]}
+{"text": "aia status of vehicle cooling loop, show pressurized rover external temperature, and show ev2 primary oxygen storage please", "intents": ["get_cabin_cooling", "get_external_temp", "get_oxy_pri_storage_eva2"]}
+{"text": "give me rover external temperature, read suit one total suit pressure, and fetch suit one secondary battery", "intents": ["get_external_temp", "get_secondary_battery_level_eva1", "get_suit_pressure_total_eva1"]}
+{"text": "assistant read suit two co2 scrubber b, check rover ac, and read pr distance from base", "intents": ["get_cabin_cooling", "get_distance_from_base", "get_scrubber_b_co2_storage_eva2"]}
+{"text": "switch pr cabin heating on, and tell me ev1 other gas pressure please", "intents": ["get_suit_pressure_other_eva1", "set_cabin_heating_on"]}
+{"text": "tell me pr coolant storage then what is pr range to base", "intents": ["get_coolant_storage", "get_distance_from_base"]}
+{"text": "aia fetch pressurized rover sim status as well as give me eva 1 eva timer", "intents": ["get_eva_elapsed_time_eva1", "get_sim_running"]}
+{"text": "what is pressurized rover y position as well as status of suit one scrubber a co2 please", "intents": ["get_rover_pos_y", "get_scrubber_a_co2_storage_eva1"]}
+{"text": "tell me astronaut one pulse, what's pressurized rover terrain slope, and fetch pr oxygen tank", "intents": ["get_heart_rate_eva1", "get_oxygen_tank", "get_surface_incline"]}
+{"text": "whats eva 1 scrubber a storage, whats astronaut two suit oxygen pressure, and tell me vehicle roll", "intents": ["get_roll", "get_scrubber_a_co2_storage_eva1", "get_suit_pressure_oxy_eva2"]}
+{"text": "tell me rover pitch, report suit one primary oxygen pressure, and read pr range array plz", "intents": ["get_lidar", "get_oxy_pri_pressure_eva1", "get_pitch"]}
+{"text": "quick status show astronaut two helmet co2 pressure, what is pr pitch, and show eva 2 primary fan speed", "intents": ["get_fan_pri_rpm_eva2", "get_helmet_pressure_co2_eva2", "get_pitch"]}
+{"text": "give me astronaut one coolant liquid pressure, and report astronaut two overall suit pressure plz", "intents": ["get_coolant_liquid_pressure_eva1", "get_suit_pressure_total_eva2"]}
+{"text": "what is vehicle lights, status of eva 2 suit oxygen pressure, and what's rover ac please", "intents": ["get_cabin_cooling", "get_lights_on", "get_suit_pressure_oxy_eva2"]}
+{"text": "quick status show pr battery charge, what's eva 1 co2 pressure in suit, and turn pr cabin cooling on", "intents": ["get_battery_level", "get_suit_pressure_co2_eva1", "set_cabin_cooling_on"]}
+{"text": "tell me crew member two overall suit pressure, what's suit two helmet co2 pressure, and give me crew member two suit temperature", "intents": ["get_helmet_pressure_co2_eva2", "get_suit_pressure_total_eva2", "get_temperature_eva2"]}
+{"text": "give me crew member one primary battery, what's astronaut one co2 production, and tell me pressurized rover backup battery", "intents": ["get_co2_production_eva1", "get_primary_battery_level_eva1", "get_secondary_battery_level"]}
+{"text": "status of vehicle coolant level, read rover bank angle, and tell me ev2 other suit pressure", "intents": ["get_coolant_storage", "get_roll", "get_suit_pressure_other_eva2"]}
+{"text": "assistant tell me crew member two secondary fan rpm and status of pr co2 scrubber b", "intents": ["get_fan_sec_rpm_eva2", "get_scrubber_b_co2_storage"]}
+{"text": "quick status report pr lights then give me vehicle coolant storage", "intents": ["get_coolant_storage", "get_lights_on"]}
+{"text": "fetch suit one primary o2 storage, check astronaut two coolant level, and read pressurized rover steering", "intents": ["get_coolant_storage_eva2", "get_oxy_pri_storage_eva1", "get_steering"]}
+{"text": "fetch eva 1 primary oxygen storage, read pr primary fan speed, and show rover odometer distance", "intents": ["get_distance_traveled", "get_fan_pri_rpm", "get_oxy_pri_storage_eva1"]}
+{"text": "aia check crew member one bpm, fetch vehicle inside temperature, and report rover coolant level", "intents": ["get_cabin_temperature", "get_coolant_storage", "get_heart_rate_eva1"]}
+{"text": "aia what's rover cabin cooling then report rover wheel angle", "intents": ["get_cabin_cooling", "get_steering"]}
+{"text": "fetch rover sim status, fetch astronaut two other suit pressure, and tell me rover scrubber a storage", "intents": ["get_scrubber_a_co2_storage", "get_sim_running", "get_suit_pressure_other_eva2"]}
+{"text": "quick status report suit one coolant level, fetch crew member two backup fan speed, and report rover elevation", "intents": ["get_coolant_storage_eva1", "get_fan_sec_rpm_eva2", "get_rover_pos_z"]}
+{"text": "quick status fetch pr cabin heating, what is rover oxygen tank, and tell me eva 2 co2 scrubber b", "intents": ["get_cabin_heating", "get_oxygen_tank", "get_scrubber_b_co2_storage_eva2"]}
+{"text": "quick status tell me vehicle o2 pressure plus check pressurized rover throttle percent plz", "intents": ["get_oxygen_pressure", "get_throttle"]}
+{"text": "check astronaut one primary oxygen storage, fetch suit two other gas pressure, and check eva 2 total suit pressure plz", "intents": ["get_oxy_pri_storage_eva1", "get_suit_pressure_other_eva2", "get_suit_pressure_total_eva2"]}
+{"text": "quick status tell me eva 1 suit o2 pressure as well as fetch pressurized rover x position", "intents": ["get_rover_pos_x", "get_suit_pressure_oxy_eva1"]}
+{"text": "what's astronaut one primary oxygen pressure, check astronaut two primary o2 pressure, and read vehicle internal pressure", "intents": ["get_cabin_pressure", "get_oxy_pri_pressure_eva1", "get_oxy_pri_pressure_eva2"]}
+{"text": "assistant fetch crew member one secondary battery level, status of rover y position, and report vehicle odometer distance", "intents": ["get_distance_traveled", "get_rover_pos_y", "get_secondary_battery_level_eva1"]}
+{"text": "quick status change rover ac off, and report crew member one co2 production", "intents": ["get_co2_production_eva1", "set_cabin_cooling_off"]}
+{"text": "status of eva 2 suit temperature plus what's crew member two pulse", "intents": ["get_heart_rate_eva2", "get_temperature_eva2"]}
+{"text": "status of pr dust link, what is vehicle backup fan speed, and show rover tilt", "intents": ["get_dust_connected", "get_fan_sec_rpm", "get_pitch"]}
+{"text": "aia read suit one suit elapsed time, read pr steering input, and give me vehicle oxygen reserve please", "intents": ["get_eva_elapsed_time_eva1", "get_oxygen_storage", "get_steering"]}
+{"text": "quick status change pr cabin cooling off plus switch rover lights off", "intents": ["set_cabin_cooling_off", "set_lights_off"]}
+{"text": "report vehicle total distance then report vehicle elevation", "intents": ["get_distance_traveled", "get_rover_pos_z"]}
+{"text": "read suit one helmet co2 pressure, whats suit one other gas pressure, and give me ev1 co2 production", "intents": ["get_co2_production_eva1", "get_helmet_pressure_co2_eva1", "get_suit_pressure_other_eva1"]}
+{"text": "show eva 1 secondary oxygen storage as well as whats suit two co2 pressure in suit plz", "intents": ["get_oxy_sec_storage_eva1", "get_suit_pressure_co2_eva2"]}
+{"text": "quick status tell me eva 2 suit temperature, status of ev1 secondary fan rpm, and check eva 1 backup battery", "intents": ["get_fan_sec_rpm_eva1", "get_secondary_battery_level_eva1", "get_temperature_eva2"]}
+{"text": "assistant show vehicle ac then give me vehicle throttle percent please", "intents": ["get_cabin_cooling", "get_throttle"]}
+{"text": "what is pressurized rover temp setpoint, fetch eva 2 bpm, and report pressurized rover simulation state", "intents": ["get_cabin_temperature_target", "get_heart_rate_eva2", "get_sim_running"]}
+{"text": "what is pr lights as well as check pr grade please", "intents": ["get_lights_on", "get_surface_incline"]}
+{"text": "quick status give me eva 1 suit oxygen pressure, fetch vehicle cooling pressure, and check pressurized rover coolant level", "intents": ["get_coolant_pressure", "get_coolant_storage", "get_suit_pressure_oxy_eva1"]}
+{"text": "check pressurized rover y position, show suit one secondary battery level, and show rover sim running flag", "intents": ["get_rover_pos_y", "get_secondary_battery_level_eva1", "get_sim_running"]}
+{"text": "quick status report crew member two primary o2 storage, what is astronaut one coolant liquid pressure, and turn pressurized rover lights off", "intents": ["get_coolant_liquid_pressure_eva1", "get_oxy_pri_storage_eva2", "set_lights_off"]}
+{"text": "assistant give me rover east west coordinate, read suit one backup battery, and give me rover speed", "intents": ["get_rover_pos_x", "get_secondary_battery_level_eva1", "get_speed"]}
+{"text": "status of rover oxygen pressure plus read rover battery charge", "intents": ["get_battery_level", "get_oxygen_pressure"]}
+{"text": "check astronaut one scrubber b storage as well as report ev1 non o2 co2 pressure please", "intents": ["get_scrubber_b_co2_storage_eva1", "get_suit_pressure_other_eva1"]}
+{"text": "aia change pr heater off as well as what's vehicle coolant level", "intents": ["get_coolant_storage", "set_cabin_heating_off"]}
+{"text": "aia show rover lidar, and show pressurized rover inside temperature please", "intents": ["get_cabin_temperature", "get_lidar"]}
+{"text": "assistant tell me pr external temperature, status of astronaut two o2 usage, and what's pressurized rover oxygen pressure", "intents": ["get_external_temp", "get_oxy_consumption_eva2", "get_oxygen_pressure"]}
+{"text": "put pressurized rover cabin cooling on, read crew member two co2 scrubber b, and what's ev2 battery level please", "intents": ["get_battery_level_eva2", "get_scrubber_b_co2_storage_eva2", "set_cabin_cooling_on"]}
+{"text": "aia what is rover secondary battery as well as read rover brakes please", "intents": ["get_brakes", "get_secondary_battery_level"]}
+{"text": "quick status give me astronaut one primary o2 storage, report eva 1 other gas pressure, and give me astronaut one backup fan speed", "intents": ["get_fan_sec_rpm_eva1", "get_oxy_pri_storage_eva1", "get_suit_pressure_other_eva1"]}
+{"text": "aia tell me astronaut two secondary oxygen storage, and give me rover coolant storage", "intents": ["get_coolant_storage", "get_oxy_sec_storage_eva2"]}
+{"text": "quick status give me astronaut one co2 generation rate plus check crew member one fan a rpm", "intents": ["get_co2_production_eva1", "get_fan_pri_rpm_eva1"]}
+{"text": "aia what's crew member two other gas pressure, read pressurized rover east west coordinate, and report pr met", "intents": ["get_rover_elapsed_time", "get_rover_pos_x", "get_suit_pressure_other_eva2"]}
+{"text": "change vehicle lights off and fetch pr brake state plz", "intents": ["get_brakes", "set_lights_off"]}
+{"text": "aia read astronaut two suit elapsed time then read vehicle unreal link", "intents": ["get_dust_connected", "get_eva_elapsed_time_eva2"]}
+{"text": "quick status read pr secondary fan rpm as well as give me pressurized rover primary fan rpm", "intents": ["get_fan_pri_rpm", "get_fan_sec_rpm"]}
+{"text": "toggle pressurized rover lights on, report eva 1 o2 burn rate, and put pressurized rover lights off", "intents": ["get_oxy_consumption_eva1", "set_lights_off", "set_lights_on"]}
+{"text": "read pr outside temp plus show suit two backup fan speed", "intents": ["get_external_temp", "get_fan_sec_rpm_eva2"]}
+{"text": "set vehicle cooling on, status of astronaut one primary fan speed, and report astronaut one coolant liquid pressure", "intents": ["get_coolant_liquid_pressure_eva1", "get_fan_pri_rpm_eva1", "set_cabin_cooling_on"]}
+{"text": "report crew member one overall suit pressure, what's rover sun exposure, and fetch pressurized rover lights", "intents": ["get_lights_on", "get_suit_pressure_total_eva1", "get_sunlight"]}
+{"text": "assistant report rover inside temperature plus give me pr scrubber b storage", "intents": ["get_cabin_temperature", "get_scrubber_b_co2_storage"]}
+{"text": "fetch pressurized rover wheel angle, check pr sim running flag, and status of ev1 secondary fan rpm", "intents": ["get_fan_sec_rpm_eva1", "get_sim_running", "get_steering"]}
+{"text": "read ev1 coolant liquid pressure, check pr lidar scan, and read pr secondary fan rpm", "intents": ["get_coolant_liquid_pressure_eva1", "get_fan_sec_rpm", "get_lidar"]}
+{"text": "quick status fetch pressurized rover battery level, give me pr sim running flag, and whats suit one non o2 co2 pressure plz", "intents": ["get_battery_level", "get_sim_running", "get_suit_pressure_other_eva1"]}
+{"text": "fetch astronaut two overall battery, and what's eva 2 primary oxygen storage", "intents": ["get_battery_level_eva2", "get_oxy_pri_storage_eva2"]}
+{"text": "aia what is astronaut two suit oxygen pressure, show astronaut two total suit pressure, and what is ev2 primary o2 tank level", "intents": ["get_oxy_pri_storage_eva2", "get_suit_pressure_oxy_eva2", "get_suit_pressure_total_eva2"]}
+{"text": "report crew member two primary fan speed, fetch astronaut one suit temperature, and change pressurized rover heater off please", "intents": ["get_fan_pri_rpm_eva2", "get_temperature_eva1", "set_cabin_heating_off"]}
+{"text": "quick status report vehicle ac, read suit two backup fan speed, and check astronaut two o2 usage", "intents": ["get_cabin_cooling", "get_fan_sec_rpm_eva2", "get_oxy_consumption_eva2"]}
+{"text": "assistant give me pressurized rover z coordinate, what's pressurized rover distance traveled, and report pressurized rover wheel angle", "intents": ["get_distance_traveled", "get_rover_pos_z", "get_steering"]}
+{"text": "quick status give me vehicle cooling pressure, read crew member one liquid side coolant pressure, and change rover lights on plz", "intents": ["get_coolant_liquid_pressure_eva1", "get_coolant_pressure", "set_lights_on"]}
+{"text": "aia what is vehicle simulation state, and give me pr temp setpoint", "intents": ["get_cabin_temperature_target", "get_sim_running"]}
+{"text": "what is suit two suit o2 pressure plus tell me pressurized rover co2 scrubber b please", "intents": ["get_scrubber_b_co2_storage", "get_suit_pressure_oxy_eva2"]}
+{"text": "show crew member one total suit pressure, and tell me pr lights", "intents": ["get_lights_on", "get_suit_pressure_total_eva1"]}
+{"text": "whats astronaut one primary fan speed, check eva 1 other gas pressure, and show suit one main battery plz", "intents": ["get_fan_pri_rpm_eva1", "get_primary_battery_level_eva1", "get_suit_pressure_other_eva1"]}
+{"text": "quick status check pressurized rover scrubber a storage, what's rover lidar scan, and status of crew member two oxygen consumption please", "intents": ["get_lidar", "get_oxy_consumption_eva2", "get_scrubber_a_co2_storage"]}
+{"text": "show pr cabin heating then put pr cabin heating off please", "intents": ["get_cabin_heating", "set_cabin_heating_off"]}
+{"text": "fetch eva 2 co2 pressure in suit, what's suit one secondary battery level, and whats pr acceleration command", "intents": ["get_secondary_battery_level_eva1", "get_suit_pressure_co2_eva2", "get_throttle"]}
+{"text": "what is astronaut two co2 pressure in suit as well as read suit one coolant storage please", "intents": ["get_coolant_storage_eva1", "get_suit_pressure_co2_eva2"]}
+{"text": "give me crew member two primary o2 tank level then check eva 1 liquid side coolant pressure please", "intents": ["get_coolant_liquid_pressure_eva1", "get_oxy_pri_storage_eva2"]}
+{"text": "check rover cabin pressure plus what is astronaut one gas side coolant pressure", "intents": ["get_cabin_pressure", "get_coolant_gas_pressure_eva1"]}
+{"text": "quick status tell me crew member two thermal reading, what's eva 2 co2 pressure in helmet, and tell me pr backup fan speed", "intents": ["get_fan_sec_rpm", "get_helmet_pressure_co2_eva2", "get_temperature_eva2"]}
+{"text": "aia what's crew member one co2 pressure in suit as well as report crew member one co2 generation rate", "intents": ["get_co2_production_eva1", "get_suit_pressure_co2_eva1"]}
+{"text": "check crew member one primary oxygen storage, check suit one secondary fan rpm, and what's rover cabin temperature", "intents": ["get_cabin_temperature", "get_fan_sec_rpm_eva1", "get_oxy_pri_storage_eva1"]}
+{"text": "what's rover bank angle plus status of vehicle backup fan speed please", "intents": ["get_fan_sec_rpm", "get_roll"]}
+{"text": "what's rover cabin temperature, show rover lidar, and what's pressurized rover scrubber b storage", "intents": ["get_cabin_temperature", "get_lidar", "get_scrubber_b_co2_storage"]}
+{"text": "aia what's pressurized rover lights, status of vehicle throttle percent, and fetch pr steering input", "intents": ["get_lights_on", "get_steering", "get_throttle"]}
+{"text": "whats ev2 primary fan speed, what's pressurized rover base distance, and give me pressurized rover tilt", "intents": ["get_distance_from_base", "get_fan_pri_rpm_eva2", "get_pitch"]}
+{"text": "set rover ac on then status of astronaut one secondary battery", "intents": ["get_secondary_battery_level_eva1", "set_cabin_cooling_on"]}
+{"text": "read pr oxygen tank, show vehicle sunlight, and what's vehicle cabin setpoint", "intents": ["get_cabin_temperature_target", "get_oxygen_tank", "get_sunlight"]}
+{"text": "status of ev1 scrubber b co2, status of ev2 scrubber a storage, and report ev2 coolant storage", "intents": ["get_coolant_storage_eva2", "get_scrubber_a_co2_storage_eva2", "get_scrubber_b_co2_storage_eva1"]}
+{"text": "read pressurized rover cabin heating, report suit one backup battery, and give me astronaut one fan a rpm plz", "intents": ["get_cabin_heating", "get_fan_pri_rpm_eva1", "get_secondary_battery_level_eva1"]}
+{"text": "assistant change pr ac off plus fetch rover cabin pressure", "intents": ["get_cabin_pressure", "set_cabin_cooling_off"]}
+{"text": "read astronaut two o2 usage plus what's astronaut one co2 pressure in suit", "intents": ["get_oxy_consumption_eva2", "get_suit_pressure_co2_eva1"]}
+{"text": "tell me pressurized rover co2 scrubber b, whats pressurized rover throttle percent, and fetch crew member one secondary oxygen storage", "intents": ["get_oxy_sec_storage_eva1", "get_scrubber_b_co2_storage", "get_throttle"]}
+{"text": "toggle rover cooling on, whats crew member two battery charge, and change vehicle ac off plz", "intents": ["get_battery_level_eva2", "set_cabin_cooling_off", "set_cabin_cooling_on"]}
+{"text": "aia show pressurized rover scrubber a co2, show pressurized rover cabin pressure, and tell me rover ac", "intents": ["get_cabin_cooling", "get_cabin_pressure", "get_scrubber_a_co2_storage"]}
+{"text": "assistant status of pressurized rover lidar plus read pressurized rover speed", "intents": ["get_lidar", "get_speed"]}
+{"text": "quick status what's astronaut two primary o2 tank level then tell me pr ambient temperature please", "intents": ["get_external_temp", "get_oxy_pri_storage_eva2"]}
+{"text": "check pr o2 pressure, what's rover tilt, and what's rover range array", "intents": ["get_lidar", "get_oxygen_pressure", "get_pitch"]}
+{"text": "give me pressurized rover z coordinate plus read pressurized rover primary battery", "intents": ["get_primary_battery_level", "get_rover_pos_z"]}
+{"text": "tell me suit one o2 usage, read vehicle heater, and give me pressurized rover lights", "intents": ["get_cabin_heating", "get_lights_on", "get_oxy_consumption_eva1"]}
+{"text": "report rover met, report crew member one backup battery, and what is ev1 secondary oxygen pressure please", "intents": ["get_oxy_sec_pressure_eva1", "get_rover_elapsed_time", "get_secondary_battery_level_eva1"]}
+{"text": "check vehicle cooling, give me crew member two gas side coolant pressure, and tell me astronaut one gas side coolant pressure", "intents": ["get_cabin_cooling", "get_coolant_gas_pressure_eva1", "get_coolant_gas_pressure_eva2"]}
+{"text": "report pressurized rover scrubber a co2, and fetch suit one coolant liquid pressure", "intents": ["get_coolant_liquid_pressure_eva1", "get_scrubber_a_co2_storage"]}
+{"text": "check eva 2 primary o2 pressure, read astronaut two primary fan speed, and what's vehicle overall battery please", "intents": ["get_battery_level", "get_fan_pri_rpm_eva2", "get_oxy_pri_pressure_eva2"]}
+{"text": "quick status tell me rover yaw heading then read vehicle speed", "intents": ["get_heading", "get_speed"]}
+{"text": "what's suit two o2 burn rate, status of vehicle roll, and what's ev1 coolant gas pressure", "intents": ["get_coolant_gas_pressure_eva1", "get_oxy_consumption_eva2", "get_roll"]}
+{"text": "aia check pr z coordinate, read crew member one coolant level, and give me vehicle scrubber b co2", "intents": ["get_coolant_storage_eva1", "get_rover_pos_z", "get_scrubber_b_co2_storage"]}
+{"text": "status of eva 2 scrubber a storage, check eva 1 secondary battery level, and status of crew member two other suit pressure", "intents": ["get_scrubber_a_co2_storage_eva2", "get_secondary_battery_level_eva1", "get_suit_pressure_other_eva2"]}
+{"text": "quick status change pressurized rover cooling off, fetch rover surface incline, and read pressurized rover oxygen tank", "intents": ["get_oxygen_tank", "get_surface_incline", "set_cabin_cooling_off"]}
+{"text": "tell me rover scrubber a co2 then report ev2 battery level", "intents": ["get_battery_level_eva2", "get_scrubber_a_co2_storage"]}
+{"text": "what's vehicle cabin temperature, tell me pressurized rover north south coordinate, and what is pr secondary battery level please", "intents": ["get_cabin_temperature", "get_rover_pos_y", "get_secondary_battery_level"]}
+{"text": "give me astronaut two secondary o2 pressure, and show vehicle y position please", "intents": ["get_oxy_sec_pressure_eva2", "get_rover_pos_y"]}
+{"text": "tell me astronaut two suit temperature, report astronaut two fan a rpm, and what is rover odometer distance please", "intents": ["get_distance_traveled", "get_fan_pri_rpm_eva2", "get_temperature_eva2"]}
+{"text": "quick status report ev2 suit co2 pressure then check astronaut one secondary fan rpm", "intents": ["get_fan_sec_rpm_eva1", "get_suit_pressure_co2_eva2"]}
+{"text": "assistant read astronaut one liquid side coolant pressure, tell me suit two pulse, and fetch eva 1 suit co2 pressure plz", "intents": ["get_coolant_liquid_pressure_eva1", "get_heart_rate_eva2", "get_suit_pressure_co2_eva1"]}
+{"text": "whats vehicle lidar, whats rover scrubber b storage, and give me vehicle cabin temperature target plz", "intents": ["get_cabin_temperature_target", "get_lidar", "get_scrubber_b_co2_storage"]}
+{"text": "assistant show crew member two liquid side coolant pressure, give me eva 1 bpm, and show pressurized rover o2 storage", "intents": ["get_coolant_liquid_pressure_eva2", "get_heart_rate_eva1", "get_oxygen_storage"]}
+{"text": "status of ev1 non o2 co2 pressure, tell me vehicle coolant level, and status of crew member two secondary oxygen pressure please", "intents": ["get_coolant_storage", "get_oxy_sec_pressure_eva2", "get_suit_pressure_other_eva1"]}
+{"text": "assistant read suit one primary fan rpm as well as give me vehicle heating", "intents": ["get_cabin_heating", "get_fan_pri_rpm_eva1"]}
+{"text": "what's astronaut two liquid side coolant pressure, check crew member two primary o2 pressure, and show ev1 scrubber b storage", "intents": ["get_coolant_liquid_pressure_eva2", "get_oxy_pri_pressure_eva2", "get_scrubber_b_co2_storage_eva1"]}
+{"text": "set rover cabin cooling off, whats rover scrubber b co2, and status of vehicle main battery", "intents": ["get_primary_battery_level", "get_scrubber_b_co2_storage", "set_cabin_cooling_off"]}
+{"text": "read pressurized rover illumination as well as fetch eva 1 primary fan speed please", "intents": ["get_fan_pri_rpm_eva1", "get_sunlight"]}
+{"text": "toggle pressurized rover lights on, status of ev1 secondary battery, and read pr steering input please", "intents": ["get_secondary_battery_level_eva1", "get_steering", "set_lights_on"]}
+{"text": "aia fetch pressurized rover o2 tank, and tell me crew member one o2 usage", "intents": ["get_oxy_consumption_eva1", "get_oxygen_tank"]}
+{"text": "check rover brake state, status of astronaut one gas side coolant pressure, and whats pr secondary fan rpm", "intents": ["get_brakes", "get_coolant_gas_pressure_eva1", "get_fan_sec_rpm"]}
+{"text": "what's crew member two primary o2 pressure, tell me pressurized rover terrain slope, and fetch pressurized rover oxygen pressure", "intents": ["get_oxy_pri_pressure_eva2", "get_oxygen_pressure", "get_surface_incline"]}
+{"text": "aia set rover lights off, report pressurized rover lidar scan, and fetch suit one main battery", "intents": ["get_lidar", "get_primary_battery_level_eva1", "set_lights_off"]}
+{"text": "assistant give me ev1 other suit pressure, and report rover grade", "intents": ["get_suit_pressure_other_eva1", "get_surface_incline"]}
+{"text": "show vehicle battery charge and what is pressurized rover coolant level", "intents": ["get_battery_level", "get_coolant_storage"]}
+{"text": "what's rover sim status, what's pressurized rover secondary battery level, and status of pressurized rover o2 storage", "intents": ["get_oxygen_storage", "get_secondary_battery_level", "get_sim_running"]}
+{"text": "what is astronaut two oxygen consumption, and status of ev1 coolant liquid pressure please", "intents": ["get_coolant_liquid_pressure_eva1", "get_oxy_consumption_eva2"]}
+{"text": "check ev1 pulse, fetch astronaut one secondary o2 storage, and what's rover throttle percent", "intents": ["get_heart_rate_eva1", "get_oxy_sec_storage_eva1", "get_throttle"]}
+{"text": "what's pr x coordinate then what is astronaut two suit co2 pressure please", "intents": ["get_rover_pos_x", "get_suit_pressure_co2_eva2"]}
+{"text": "read rover secondary battery level, check eva 1 backup battery, and give me astronaut one primary o2 storage", "intents": ["get_oxy_pri_storage_eva1", "get_secondary_battery_level", "get_secondary_battery_level_eva1"]}
+{"text": "give me rover lights then status of pressurized rover east west coordinate please", "intents": ["get_lights_on", "get_rover_pos_x"]}
+{"text": "show suit one heart rate, and tell me ev2 o2 burn rate", "intents": ["get_heart_rate_eva1", "get_oxy_consumption_eva2"]}
+{"text": "read pressurized rover o2 storage plus tell me suit one bpm", "intents": ["get_heart_rate_eva1", "get_oxygen_storage"]}
+{"text": "quick status read ev2 overall suit pressure, status of vehicle co2 scrubber a, and tell me ev2 secondary oxygen pressure", "intents": ["get_oxy_sec_pressure_eva2", "get_scrubber_a_co2_storage", "get_suit_pressure_total_eva2"]}
+{"text": "fetch crew member one suit temperature, check rover co2 scrubber a, and status of pressurized rover throttle percent please", "intents": ["get_scrubber_a_co2_storage", "get_temperature_eva1", "get_throttle"]}
+{"text": "aia turn vehicle heating on, status of ev1 coolant gas pressure, and fetch vehicle inside temperature please", "intents": ["get_cabin_temperature", "get_coolant_gas_pressure_eva1", "set_cabin_heating_on"]}
+{"text": "quick status show rover primary fan speed as well as give me rover met", "intents": ["get_fan_pri_rpm", "get_rover_elapsed_time"]}
+{"text": "quick status show pr primary fan speed, give me pressurized rover brakes, and show crew member two coolant gas pressure please", "intents": ["get_brakes", "get_coolant_gas_pressure_eva2", "get_fan_pri_rpm"]}
+{"text": "aia check astronaut two o2 usage, tell me ev1 co2 generation rate, and whats pressurized rover primary fan speed", "intents": ["get_co2_production_eva1", "get_fan_pri_rpm", "get_oxy_consumption_eva2"]}
+{"text": "give me rover sim running flag, status of pressurized rover coolant storage, and what's ev1 primary o2 storage please", "intents": ["get_coolant_storage", "get_oxy_pri_storage_eva1", "get_sim_running"]}
+{"text": "status of eva 1 overall suit pressure, show vehicle cabin pressure, and what is crew member two liquid side coolant pressure", "intents": ["get_cabin_pressure", "get_coolant_liquid_pressure_eva2", "get_suit_pressure_total_eva1"]}
+{"text": "tell me pressurized rover temp setpoint, status of astronaut one main battery, and check rover co2 scrubber a please", "intents": ["get_cabin_temperature_target", "get_primary_battery_level_eva1", "get_scrubber_a_co2_storage"]}
+{"text": "read astronaut two overall suit pressure, report suit two suit o2 pressure, and status of ev1 primary battery", "intents": ["get_primary_battery_level_eva1", "get_suit_pressure_oxy_eva2", "get_suit_pressure_total_eva2"]}
+{"text": "check crew member one coolant liquid pressure, give me rover o2 tank, and fetch astronaut one o2 usage", "intents": ["get_coolant_liquid_pressure_eva1", "get_oxy_consumption_eva1", "get_oxygen_tank"]}
+{"text": "give me pressurized rover o2 tank plus what's pr coolant storage please", "intents": ["get_coolant_storage", "get_oxygen_tank"]}
+{"text": "assistant check crew member two coolant liquid pressure then tell me crew member one secondary o2 tank level", "intents": ["get_coolant_liquid_pressure_eva2", "get_oxy_sec_storage_eva1"]}
+{"text": "fetch eva 2 primary fan rpm, and check pr velocity", "intents": ["get_fan_pri_rpm_eva2", "get_speed"]}
+{"text": "read crew member one primary fan speed, turn pressurized rover cabin heating off, and give me crew member one co2 pressure in helmet", "intents": ["get_fan_pri_rpm_eva1", "get_helmet_pressure_co2_eva1", "set_cabin_heating_off"]}
+{"text": "tell me rover cooling pressure, give me pressurized rover coolant storage, and give me suit two bpm", "intents": ["get_coolant_pressure", "get_coolant_storage", "get_heart_rate_eva2"]}
+{"text": "check eva 2 coolant level plus report vehicle lidar scan", "intents": ["get_coolant_storage_eva2", "get_lidar"]}
+{"text": "assistant whats astronaut two other gas pressure, turn rover cabin cooling off, and check pressurized rover ground speed", "intents": ["get_speed", "get_suit_pressure_other_eva2", "set_cabin_cooling_off"]}
+{"text": "assistant check suit one helmet co2 pressure as well as status of pressurized rover mission elapsed time", "intents": ["get_helmet_pressure_co2_eva1", "get_rover_elapsed_time"]}
+{"text": "show rover sunlight, give me astronaut one primary oxygen pressure, and turn pressurized rover lights on", "intents": ["get_oxy_pri_pressure_eva1", "get_sunlight", "set_lights_on"]}
+{"text": "check crew member one o2 burn rate, show rover brake state, and tell me suit two primary fan rpm please", "intents": ["get_brakes", "get_fan_pri_rpm_eva2", "get_oxy_consumption_eva1"]}
+{"text": "quick status status of eva 2 co2 production, read vehicle lights, and fetch crew member one heart rate", "intents": ["get_co2_production_eva2", "get_heart_rate_eva1", "get_lights_on"]}
+{"text": "show pressurized rover scrubber b co2, set pressurized rover cooling on, and read suit one coolant gas pressure", "intents": ["get_coolant_gas_pressure_eva1", "get_scrubber_b_co2_storage", "set_cabin_cooling_on"]}
+{"text": "give me pressurized rover brake state, what's eva 2 gas side coolant pressure, and fetch vehicle heater", "intents": ["get_brakes", "get_cabin_heating", "get_coolant_gas_pressure_eva2"]}
+{"text": "quick status report ev2 co2 pressure in suit as well as fetch pressurized rover o2 storage please", "intents": ["get_oxygen_storage", "get_suit_pressure_co2_eva2"]}
+{"text": "give me suit one fan a rpm and show rover external temperature", "intents": ["get_external_temp", "get_fan_pri_rpm_eva1"]}
+{"text": "report ev2 suit elapsed time, give me suit two primary fan speed, and what's ev1 secondary oxygen storage", "intents": ["get_eva_elapsed_time_eva2", "get_fan_pri_rpm_eva2", "get_oxy_sec_storage_eva1"]}
+{"text": "assistant switch pr lights on plus what's astronaut one primary o2 tank level plz", "intents": ["get_oxy_pri_storage_eva1", "set_lights_on"]}
+{"text": "status of crew member one primary battery and check eva 2 secondary oxygen pressure", "intents": ["get_oxy_sec_pressure_eva2", "get_primary_battery_level_eva1"]}
+{"text": "assistant check rover x coordinate, and give me vehicle ac", "intents": ["get_cabin_cooling", "get_rover_pos_x"]}
+{"text": "quick status check pr range array, show astronaut one secondary o2 storage, and tell me ev2 eva elapsed time", "intents": ["get_eva_elapsed_time_eva2", "get_lidar", "get_oxy_sec_storage_eva1"]}
+{"text": "check rover x coordinate, tell me crew member one coolant gas pressure, and report pressurized rover steering input", "intents": ["get_coolant_gas_pressure_eva1", "get_rover_pos_x", "get_steering"]}
+{"text": "change vehicle heater on, show astronaut one liquid side coolant pressure, and toggle pressurized rover cooling loop on", "intents": ["get_coolant_liquid_pressure_eva1", "set_cabin_cooling_on", "set_cabin_heating_on"]}
+{"text": "aia status of suit two suit co2 pressure, what is suit two coolant storage, and status of suit two overall suit pressure", "intents": ["get_coolant_storage_eva2", "get_suit_pressure_co2_eva2", "get_suit_pressure_total_eva2"]}
+{"text": "report ev1 coolant level, and give me ev1 overall suit pressure", "intents": ["get_coolant_storage_eva1", "get_suit_pressure_total_eva1"]}
+{"text": "quick status give me pressurized rover coolant storage, report rover velocity, and status of suit one total suit pressure", "intents": ["get_coolant_storage", "get_speed", "get_suit_pressure_total_eva1"]}
+{"text": "assistant read pr ac and give me vehicle brake state", "intents": ["get_brakes", "get_cabin_cooling"]}
+{"text": "assistant show pr acceleration command as well as tell me eva 2 secondary oxygen pressure", "intents": ["get_oxy_sec_pressure_eva2", "get_throttle"]}
+{"text": "quick status what is pressurized rover distance from base then tell me pr dust connection", "intents": ["get_distance_from_base", "get_dust_connected"]}
+{"text": "set vehicle heating off as well as fetch eva 2 o2 usage", "intents": ["get_oxy_consumption_eva2", "set_cabin_heating_off"]}
+{"text": "aia show suit one suit oxygen pressure, status of pr scrubber b co2, and fetch crew member two primary o2 storage", "intents": ["get_oxy_pri_storage_eva2", "get_scrubber_b_co2_storage", "get_suit_pressure_oxy_eva1"]}
+{"text": "assistant show pressurized rover battery charge and give me vehicle fan b rpm please", "intents": ["get_battery_level", "get_fan_sec_rpm"]}
+{"text": "quick status show astronaut one temperature as well as what's pressurized rover secondary fan rpm", "intents": ["get_fan_sec_rpm", "get_temperature_eva1"]}
+{"text": "read vehicle y position, what is pressurized rover base distance, and give me ev2 scrubber a storage", "intents": ["get_distance_from_base", "get_rover_pos_y", "get_scrubber_a_co2_storage_eva2"]}
+{"text": "aia check pressurized rover met, show pressurized rover lights, and status of pressurized rover battery level please", "intents": ["get_battery_level", "get_lights_on", "get_rover_elapsed_time"]}
+{"text": "what is vehicle primary fan rpm, fetch crew member one o2 burn rate, and status of suit one coolant liquid pressure", "intents": ["get_coolant_liquid_pressure_eva1", "get_fan_pri_rpm", "get_oxy_consumption_eva1"]}
+{"text": "give me astronaut two coolant storage, and status of astronaut one other suit pressure", "intents": ["get_coolant_storage_eva2", "get_suit_pressure_other_eva1"]}
+{"text": "read rover co2 scrubber b, and fetch ev2 secondary o2 tank level", "intents": ["get_oxy_sec_storage_eva2", "get_scrubber_b_co2_storage"]}
+{"text": "give me rover scrubber a co2, what's pr heater, and read eva 1 overall suit pressure", "intents": ["get_cabin_heating", "get_scrubber_a_co2_storage", "get_suit_pressure_total_eva1"]}
+{"text": "fetch eva 2 co2 scrubber a, what's astronaut one suit co2 pressure, and fetch vehicle y position please", "intents": ["get_rover_pos_y", "get_scrubber_a_co2_storage_eva2", "get_suit_pressure_co2_eva1"]}
+{"text": "aia what's pressurized rover acceleration command, show pr o2 storage, and what is suit one secondary fan rpm", "intents": ["get_fan_sec_rpm_eva1", "get_oxygen_storage", "get_throttle"]}
+{"text": "assistant tell me crew member one co2 pressure in helmet, and read eva 2 temperature", "intents": ["get_helmet_pressure_co2_eva1", "get_temperature_eva2"]}
+{"text": "set pr lights off, and what is astronaut two scrubber a storage please", "intents": ["get_scrubber_a_co2_storage_eva2", "set_lights_off"]}

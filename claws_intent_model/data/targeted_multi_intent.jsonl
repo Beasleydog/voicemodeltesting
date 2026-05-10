@@ -1,0 +1,50 @@
+{"text":"how quick are we moving and what's eva 1 main battery right now","intents":["get_speed","get_primary_battery_level_eva1"]}
+{"text":"give me rover speed plus suit one battery one charge","intents":["get_speed","get_primary_battery_level_eva1"]}
+{"text":"pace check on the rover, and battery two on eva one","intents":["get_speed","get_secondary_battery_level_eva1"]}
+{"text":"status ping: current velocity and eva2 battery percent","intents":["get_speed","get_battery_level_eva2"]}
+{"text":"what is our travel speed and suit two heart rate","intents":["get_speed","get_heart_rate_eva2"]}
+{"text":"pull speed, heading, and distance from base","intents":["get_speed","get_heading","get_distance_from_base"]}
+{"text":"rover is parked? confirm brakes plus speed","intents":["get_brakes","get_speed"]}
+{"text":"how fast are we rolling and is throttle high","intents":["get_speed","get_throttle"]}
+{"text":"quick nav check: x, y, and speed","intents":["get_rover_pos_x","get_rover_pos_y","get_speed"]}
+{"text":"get me the rover pace and wheel angle command","intents":["get_speed","get_steering"]}
+{"text":"eva 1 suit temp and main battery","intents":["get_temperature_eva1","get_primary_battery_level_eva1"]}
+{"text":"eva one battery one, backup battery, and total suit pressure","intents":["get_primary_battery_level_eva1","get_secondary_battery_level_eva1","get_suit_pressure_total_eva1"]}
+{"text":"what's eva1 o2 primary pressure and battery one","intents":["get_oxy_pri_pressure_eva1","get_primary_battery_level_eva1"]}
+{"text":"for eva2 give suit oxygen pressure and battery percentage","intents":["get_suit_pressure_oxy_eva2","get_battery_level_eva2"]}
+{"text":"check eva2 fan primary rpm with eva2 battery","intents":["get_fan_pri_rpm_eva2","get_battery_level_eva2"]}
+{"text":"on suit 2: fan sec rpm and heart rate","intents":["get_fan_sec_rpm_eva2","get_heart_rate_eva2"]}
+{"text":"show me helmet co2 for suit 1 and suit 1 co2 pressure","intents":["get_helmet_pressure_co2_eva1","get_suit_pressure_co2_eva1"]}
+{"text":"give scrubber b load for eva1 and scrubber b load rover","intents":["get_scrubber_b_co2_storage_eva1","get_scrubber_b_co2_storage"]}
+{"text":"i need scrubber a for eva2 and scrubber a for rover","intents":["get_scrubber_a_co2_storage_eva2","get_scrubber_a_co2_storage"]}
+{"text":"outside temp and cabin temp target","intents":["get_external_temp","get_cabin_temperature_target"]}
+{"text":"read cabin temperature then external temperature","intents":["get_cabin_temperature","get_external_temp"]}
+{"text":"oxygen tank level and oxygen line pressure rover","intents":["get_oxygen_tank","get_oxygen_pressure"]}
+{"text":"overall battery plus primary battery on rover","intents":["get_battery_level","get_primary_battery_level"]}
+{"text":"primary and secondary battery reserves on rover","intents":["get_primary_battery_level","get_secondary_battery_level"]}
+{"text":"distance traveled and current speed","intents":["get_distance_traveled","get_speed"]}
+{"text":"lidar plus sunlight plus speed","intents":["get_lidar","get_sunlight","get_speed"]}
+{"text":"coolant pressure and coolant storage on rover","intents":["get_coolant_pressure","get_coolant_storage"]}
+{"text":"eva1 coolant gas pressure and coolant liquid pressure","intents":["get_coolant_gas_pressure_eva1","get_coolant_liquid_pressure_eva1"]}
+{"text":"eva2 coolant gas loop and liquid loop pressure","intents":["get_coolant_gas_pressure_eva2","get_coolant_liquid_pressure_eva2"]}
+{"text":"co2 production and oxygen consumption for eva2","intents":["get_co2_production_eva2","get_oxy_consumption_eva2"]}
+{"text":"heart rate and suit temperature for eva1","intents":["get_heart_rate_eva1","get_temperature_eva1"]}
+{"text":"heart rate and suit temperature for eva2","intents":["get_heart_rate_eva2","get_temperature_eva2"]}
+{"text":"mission elapsed rover time with eva1 elapsed time","intents":["get_rover_elapsed_time","get_eva_elapsed_time_eva1"]}
+{"text":"eva2 elapsed time and eva2 battery","intents":["get_eva_elapsed_time_eva2","get_battery_level_eva2"]}
+{"text":"turn cabin cooling on and tell me cooling status","intents":["set_cabin_cooling_on","get_cabin_cooling"]}
+{"text":"switch cabin cooling off then confirm cooling state","intents":["set_cabin_cooling_off","get_cabin_cooling"]}
+{"text":"turn heater on and report heater state","intents":["set_cabin_heating_on","get_cabin_heating"]}
+{"text":"turn heater off and report heater state","intents":["set_cabin_heating_off","get_cabin_heating"]}
+{"text":"lights on now, then tell me light status","intents":["set_lights_on","get_lights_on"]}
+{"text":"lights off now, then confirm light status","intents":["set_lights_off","get_lights_on"]}
+{"text":"how quick we movin rn and eva1 batt one","intents":["get_speed","get_primary_battery_level_eva1"]}
+{"text":"speed rn + suit1 batt2 + suit2 batt percent","intents":["get_speed","get_secondary_battery_level_eva1","get_battery_level_eva2"]}
+{"text":"rover velocity, suit one main fan rpm, suit one battery one","intents":["get_speed","get_fan_pri_rpm_eva1","get_primary_battery_level_eva1"]}
+{"text":"check speed and dust link status","intents":["get_speed","get_dust_connected"]}
+{"text":"sim running flag and current speed","intents":["get_sim_running","get_speed"]}
+{"text":"show roll, pitch, and speed","intents":["get_roll","get_pitch","get_speed"]}
+{"text":"need speed and surface incline","intents":["get_speed","get_surface_incline"]}
+{"text":"give speed and cabin pressure","intents":["get_speed","get_cabin_pressure"]}
+{"text":"read speed and oxygen storage","intents":["get_speed","get_oxygen_storage"]}
+{"text":"speed plus fan sec rpm rover","intents":["get_speed","get_fan_sec_rpm"]}
